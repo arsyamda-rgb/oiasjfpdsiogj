@@ -1,0 +1,6 @@
+name: ElpeHud
+version: '${project.version}'
+main: dev.elpe.hud.ElpeHudPlugin
+api-version: '1.21'
+description: "Standalone replacement for the HappyHUD 'elpe' RPG hotbar HUD (boss bar + shader)."
+softdepend: [ItemsAdder, MMOCore, floodgate, Geyser-Spigot]

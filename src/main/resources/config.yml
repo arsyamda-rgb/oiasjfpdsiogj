@@ -1,0 +1,25 @@
+# ElpeHud configuration
+
+# How often (ticks) player stats are sampled. The boss bar title is only rebuilt/sent when the
+# sampled values actually changed. HappyHUD default was 5.
+update-interval-ticks: 5
+
+bossbar:
+  # The pack only blanks the YELLOW background sprite (boss_bar/yellow_background.png).
+  # Changing this makes a visible vanilla bar appear unless you also blank that colour's sprite.
+  color: YELLOW
+
+# Players connected through Geyser/Floodgate get no HUD (HappyHUD: disable-geyser-players: true).
+disable-bedrock-players: true
+# Fallback when neither Floodgate nor Geyser API is present: name prefix used for Bedrock players.
+# Set to "" to disable the fallback.
+bedrock-prefix: "."
+
+pack:
+  # Copy the bundled resource pack into ItemsAdder when the plugin enables (only if changed).
+  auto-copy: true
+  # Path relative to the server's plugins/ folder. After a copy run: /iazip
+  target: "ItemsAdder/contents/elpehud/resourcepack/assets"
+
+# Armor bar = armor attribute / this value (20 = vanilla full bar)
+armor-max: 20.0

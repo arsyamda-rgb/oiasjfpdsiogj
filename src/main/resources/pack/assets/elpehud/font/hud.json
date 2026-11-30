@@ -1,0 +1,1489 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/outline_left.png",
+      "height": 32,
+      "ascent": -128500,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/outline_right.png",
+      "height": 32,
+      "ascent": -129500,
+      "chars": [
+        "\ue001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/outline.png",
+      "height": 58,
+      "ascent": -130500,
+      "chars": [
+        "\ue002"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_empty.png",
+      "height": 2,
+      "ascent": -131500,
+      "chars": [
+        "\ue003"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/1.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue004"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/2.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue005"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/3.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue006"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/4.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue007"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/5.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue008"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/6.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue009"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/7.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue00a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/8.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue00b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/9.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue00c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/10.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue00d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/11.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue00e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/12.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue00f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/13.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue010"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/14.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue011"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/15.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue012"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/16.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue013"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/17.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue014"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/18.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue015"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/19.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue016"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/20.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue017"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/21.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue018"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/22.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue019"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/23.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue01a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/24.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue01b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/25.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue01c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/26.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue01d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/27.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue01e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/28.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue01f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/29.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue020"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/30.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue021"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/31.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue022"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/32.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue023"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/33.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue024"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/34.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue025"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/35.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue026"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/36.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue027"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/37.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue028"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/38.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue029"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/39.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue02a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/40.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue02b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/41.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue02c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/42.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue02d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/43.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue02e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/44.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue02f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/45.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue030"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/46.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue031"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/47.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue032"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/48.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue033"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/49.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue034"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/50.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue035"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/51.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue036"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/52.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue037"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/53.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue038"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/54.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue039"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/55.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue03a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/56.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue03b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/57.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue03c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/58.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue03d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/59.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue03e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/exp_fill/60.png",
+      "height": 2,
+      "ascent": -132500,
+      "chars": [
+        "\ue03f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/1.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue040"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/2.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue041"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/3.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue042"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/4.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue043"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/5.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue044"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/6.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue045"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/7.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue046"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/8.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue047"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/9.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue048"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/10.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue049"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/11.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue04a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/12.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue04b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/13.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue04c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/14.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue04d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/15.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue04e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/16.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue04f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/17.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue050"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/18.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue051"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/19.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue052"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/air/20.png",
+      "height": 3,
+      "ascent": -135500,
+      "chars": [
+        "\ue053"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/1.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue054"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/2.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue055"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/3.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue056"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/4.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue057"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/5.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue058"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/6.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue059"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/7.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue05a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/8.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue05b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/9.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue05c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/10.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue05d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/11.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue05e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/12.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue05f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/13.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue060"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/14.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue061"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/15.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue062"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/16.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue063"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/17.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue064"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/18.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue065"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/19.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue066"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/armor/20.png",
+      "height": 3,
+      "ascent": -136500,
+      "chars": [
+        "\ue067"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/up_outline.png",
+      "height": 47,
+      "ascent": -213500,
+      "chars": [
+        "\ue068"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/1.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue069"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/2.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue06a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/3.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue06b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/4.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue06c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/5.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue06d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/6.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue06e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/7.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue06f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/8.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue070"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/9.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue071"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/10.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue072"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/11.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue073"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/12.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue074"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/13.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue075"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/14.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue076"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/15.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue077"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/16.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue078"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/17.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue079"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/18.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue07a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/19.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue07b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/mana/20.png",
+      "height": 4,
+      "ascent": -214500,
+      "chars": [
+        "\ue07c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/1.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue07d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/2.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue07e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/3.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue07f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/4.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue080"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/5.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue081"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/6.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue082"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/7.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue083"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/8.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue084"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/9.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue085"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/10.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue086"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/11.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue087"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/12.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue088"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/13.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue089"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/14.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue08a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/15.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue08b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/16.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue08c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/17.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue08d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/18.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue08e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/19.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue08f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/food/20.png",
+      "height": 4,
+      "ascent": -215500,
+      "chars": [
+        "\ue090"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/1.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue091"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/2.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue092"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/3.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue093"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/4.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue094"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/5.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue095"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/6.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue096"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/7.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue097"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/8.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue098"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/9.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue099"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/10.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue09a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/11.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue09b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/12.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue09c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/13.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue09d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/14.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue09e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/15.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue09f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/16.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue0a0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/17.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue0a1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/18.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue0a2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/19.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue0a3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "elpehud:font/elpe/health/20.png",
+      "height": 4,
+      "ascent": -216500,
+      "chars": [
+        "\ue0a4"
+      ]
+    }
+  ]
+}
